@@ -1,0 +1,113 @@
+{
+  "user": [
+    {
+      "id": "rohan",
+      "name": "rohan",
+      "password": "789",
+      "email": "rohan@gmail.com",
+      "phone": "7894561233",
+      "country": "india",
+      "address": "up",
+      "gender": "male",
+      "role": "user"
+    },
+    {
+      "id": "rohan1",
+      "name": "rohan1",
+      "password": "147",
+      "email": "rohan1@gmail.com",
+      "phone": "7894561233",
+      "country": "india",
+      "address": "nagpur",
+      "gender": "female",
+      "role": "admin"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "318b",
+      "trainName": "mahabodhi",
+      "from": "delhi",
+      "to": "ssm",
+      "passengers": [
+        {
+          "name": "a",
+          "phone": "123",
+          "address": "up"
+        }
+      ],
+      "totalPassengers": 1,
+      "pricePerPerson": "900",
+      "totalPrice": 900,
+      "status": "Approved"
+    },
+    {
+      "id": "3ef0",
+      "trainName": "mahabodhi",
+      "from": "delhi",
+      "to": "ssm",
+      "passengers": [
+        {
+          "name": "b",
+          "phone": "456",
+          "address": "delhi"
+        }
+      ],
+      "totalPassengers": 1,
+      "pricePerPerson": "900",
+      "totalPrice": 900,
+      "status": "approved"
+    },
+    {
+      "id": "5183",
+      "trainName": "garibrath",
+      "from": "noida",
+      "to": "aara",
+      "passengers": [
+        {
+          "name": "abc",
+          "phone": "123",
+          "address": "jammu"
+        }
+      ],
+      "totalPassengers": 1,
+      "pricePerPerson": "600",
+      "totalPrice": 600,
+      "status": "pending"
+    }
+  ],
+  "trains": [
+    {
+      "id": "a9aa",
+      "name": "mahabodhi",
+      "start": "delhi",
+      "end": "ssm",
+      "date": "1111-11-11",
+      "price": "900"
+    },
+    {
+      "id": "242e",
+      "name": "puri",
+      "start": "up",
+      "end": "bihar",
+      "date": "1111-11-11",
+      "price": "500"
+    },
+    {
+      "id": "b255",
+      "name": "rajdhani",
+      "start": "noida",
+      "end": "up",
+      "date": "2222-02-22",
+      "price": "5000"
+    },
+    {
+      "id": "63db",
+      "name": "garibrath",
+      "start": "noida",
+      "end": "aara",
+      "date": "3333-03-31",
+      "price": "600"
+    }
+  ]
+}
